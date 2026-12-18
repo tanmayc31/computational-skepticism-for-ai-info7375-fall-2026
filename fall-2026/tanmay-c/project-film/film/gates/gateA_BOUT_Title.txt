@@ -1,0 +1,6 @@
+# Gate A rerun — 2026-11-24 22:15:12 EST — scenes.py sha256 1046a819a589e930… (final, as rendered in the 4K master)
+# command: static_scene_check.py scenes.py --class BOUT_Title (isolated folder holding only scenes.py)
+[OK   ]   [2 distinct / None beats]
+
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+exit=0

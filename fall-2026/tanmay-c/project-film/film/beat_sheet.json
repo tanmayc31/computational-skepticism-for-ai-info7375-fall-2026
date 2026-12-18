@@ -1,0 +1,1229 @@
+{
+  "metadata": {
+    "slug": "show-tell-veracite-plan",
+    "title": "Veracite",
+    "topic": "VERACITE · PROJECT FILM",
+    "skill": "show-tell",
+    "style_preset": "show-tell",
+    "channel": "veracite",
+    "channel_title": "Veracite",
+    "persona": "Tanmay Chandan",
+    "author": "Tanmay Chandan",
+    "voice": "am_onyx",
+    "voice_kokoro": "am_onyx",
+    "engine": "kokoro",
+    "clock": "narration",
+    "palette": "claude",
+    "register": "first person, plain",
+    "fps": 24,
+    "aspect_ratio": "16:9",
+    "width": 3840,
+    "height": 2160,
+    "caption_policy": "none",
+    "greeting_language": "English (Hello)",
+    "pronounce": {
+      "ALCE": "ˈɛlk",
+      "RAGChecker": "ɹˈæɡ tʃˈɛkɚ"
+    },
+    "bookend_exempt": [
+      "cold-open",
+      "bvdt"
+    ],
+    "bookend_exempt_reason": "show-tell style: opens on the hesitant writer, no verdict card; Your Turn is the Claude.ai composer. AUTHOR OVERRIDE (Tanmay, 2026-11-24): narrated by the author in the first person, so there is no Liam / in-for-Bear persona and no @NikBearBrown handle anywhere. BOUT is a drawn Manim title card instead of ClaudeTitleOutro, whose handle is hard-coded (OUTRO-LOCK.md). The outro bookend check is expected to FAIL for exactly this reason; the author's rule wins (GATE-BOOKEND.md, build-log.md). The terms card sits at B10 (start of Methods) per the author's script.",
+    "audience": "INFO 7375 course reviewers: the four required parts of a project film",
+    "source_doc": "SOURCES.md — PROJECT-BRIEF-v2.md parts 1-4, appendix A1 (RideReady evidence) and A4 (Tow Center/CJR 2025; Mata v. Avianca 2023; RAGAS; ALCE; RAGChecker; own work)",
+    "playlist": "Computational Skepticism",
+    "chapter_number": 0,
+    "tags": [
+      "Veracite",
+      "RAG evaluation",
+      "citation checking",
+      "LLM as judge",
+      "retrieval augmented generation",
+      "computational skepticism",
+      "Tanmay Chandan"
+    ],
+    "build": {
+      "at": "2026-11-24T21:25:59",
+      "cut": "master",
+      "filled": 24,
+      "of": 24,
+      "slates": [],
+      "skin_warnings": [
+        "BIDEA: palette=claude but the cold open is 'BrutalistHesitantWriter' — COLD OPEN LAW wants ClaudeComposerAsk",
+        "BOUT: palette=claude but the outro is 'un-annotated' — OUTRO LAW wants ClaudeTitleOutro"
+      ]
+    }
+  },
+  "beats": [
+    {
+      "beat_id": "BIDEA",
+      "act": "1 executive summary",
+      "lane": "bookend",
+      "proof_gate": "SHOW",
+      "narration_text": "Hello, I'm Tanmay. When an AI answer shows a citation, we tend to trust it. My project, Veracite, checks whether we should.",
+      "estimated_duration_s": 8.8,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "REMOTION",
+        "source": "own",
+        "show": [
+          {
+            "at": 0.0,
+            "event": "types 'Is my AI app accurate?'"
+          },
+          {
+            "at": 0.62,
+            "event": "corrects to 'Is each citation real?'"
+          }
+        ],
+        "remotion": {
+          "pattern": "BrutalistHesitantWriter",
+          "props": {
+            "text": "Is my AI app accurate?",
+            "triggerWords": "my AI app accurate",
+            "replacementWords": "each citation real",
+            "fontSize": 70,
+            "charMs": 22,
+            "hesitateBetween": 6,
+            "hesitateWithin": 1,
+            "mistakeRate": 2,
+            "jitter": 20,
+            "seed": "show-tell-veracite-plan",
+            "banner": ""
+          }
+        }
+      },
+      "lead_silence_s": 0.8,
+      "motion_claim": "The writer types the naive accuracy question and corrects it to the real one: is each citation real.",
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Hesitant-writer bookend: the correction is the motion."
+      },
+      "actual_duration_s": 8.65,
+      "audio_file": "mp3/beat-BIDEA.mp3",
+      "render_duration_s": 8.666666666666666,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/BIDEA.mp4",
+        "filled_by": "media",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B02",
+      "act": "1 executive summary",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "Veracite will check every claim in an AI answer against the source it cites. For each claim, it asks three questions. Is the citation real? Is the source about the right subject? And does it actually back up the claim?",
+      "estimated_duration_s": 16.0,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "An answer page splits into three claim slips; each rides through a DOTTED gate (Veracite, not built yet) to its own page; three checks light one after another.",
+        "show": [
+          {
+            "at": 0.2,
+            "event": "the answer page splits into three claim slips"
+          },
+          {
+            "at": 0.45,
+            "event": "each slip rides through the dotted gate to its page"
+          },
+          {
+            "at": 0.62,
+            "event": "check one: citation real"
+          },
+          {
+            "at": 0.78,
+            "event": "check two: right subject"
+          },
+          {
+            "at": 0.92,
+            "event": "check three: backs up the claim"
+          }
+        ],
+        "manim": {
+          "class": "B02_ClaimSlips"
+        },
+        "motion_claim": "An answer page splits into three claim slips; each rides through a DOTTED gate (Veracite, not built yet) to its own page; three checks light one after another."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 11.86,
+      "audio_file": "mp3/beat-B02.mp3",
+      "render_duration_s": 11.875,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B02.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B03",
+      "act": "1 executive summary",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "This matters because citations fail often. Columbia's Tow Center tested eight AI search tools on sixteen hundred queries. They got the source wrong more than sixty percent of the time. And in twenty twenty-three, a federal court sanctioned lawyers who filed fake case citations from ChatGPT.",
+      "estimated_duration_s": 18.4,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Eight small search boxes in a row feed a bar that fills past a '60%' line, labelled 'Tow Center, 1,600 queries'; then a plain stamp lands reading 'sanctioned'.",
+        "show": [
+          {
+            "at": 0.2,
+            "event": "eight search boxes land in a row"
+          },
+          {
+            "at": 0.38,
+            "event": "the bar fills past the 60% line"
+          },
+          {
+            "at": 0.78,
+            "event": "a plain stamp lands: 'sanctioned'"
+          }
+        ],
+        "manim": {
+          "class": "B03_TowCenter"
+        },
+        "motion_claim": "Eight small search boxes in a row feed a bar that fills past a '60%' line, labelled 'Tow Center, 1,600 queries'; then a plain stamp lands reading 'sanctioned'."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 16.34,
+      "audio_file": "mp3/beat-B03.mp3",
+      "render_duration_s": 16.375,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B03.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B04",
+      "act": "1 executive summary",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "It happened in my own app, RideReady. A Ford F-150 question, with no Ford pages indexed yet, still retrieved a Toyota Camry page, scoring zero point five four seven, above my zero point two five floor. The app declined correctly, but by luck. Nothing checked that the page was the wrong car.",
+      "estimated_duration_s": 20.8,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A 'Ford question' slip drops in; a 'Camry page' slides up; the counter climbs past the 0.25 line to 0.547; the page rides through an empty gate; a question mark lands over it.",
+        "show": [
+          {
+            "at": 0.1,
+            "event": "the Ford question slip is on stage"
+          },
+          {
+            "at": 0.3,
+            "event": "the Camry page slides up"
+          },
+          {
+            "at": 0.45,
+            "event": "the counter climbs past 0.25 to 0.547"
+          },
+          {
+            "at": 0.75,
+            "event": "the page rides through the empty gate"
+          },
+          {
+            "at": 0.88,
+            "event": "a question mark lands over the gate"
+          }
+        ],
+        "manim": {
+          "class": "B04_WrongPage"
+        },
+        "motion_claim": "A 'Ford question' slip drops in; a 'Camry page' slides up; the counter climbs past the 0.25 line to 0.547; the page rides through an empty gate; a question mark lands over it."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 17.45,
+      "audio_file": "mp3/beat-B04.mp3",
+      "render_duration_s": 17.458333333333332,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B04.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B05",
+      "act": "1 executive summary",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "When seven people tested RideReady, \"I trusted the citations\" scored lowest of six questions: three point seven one out of five.",
+      "estimated_duration_s": 8.4,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Six grey bars grow; 'trust in citations' stays shortest; the counter reads 3.71 with the printed label 'RideReady survey, n=7'.",
+        "show": [
+          {
+            "at": 0.22,
+            "event": "five bars grow"
+          },
+          {
+            "at": 0.52,
+            "event": "the short bar grows last and stays shortest"
+          },
+          {
+            "at": 0.78,
+            "event": "the 3.71 counter lands"
+          }
+        ],
+        "manim": {
+          "class": "B05_Survey"
+        },
+        "motion_claim": "Six grey bars grow; 'trust in citations' stays shortest; the counter reads 3.71 with the printed label 'RideReady survey, n=7'."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 8.23,
+      "audio_file": "mp3/beat-B05.mp3",
+      "render_duration_s": 8.25,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B05.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B06",
+      "act": "2 what others have done",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "Others have worked on this. RAGAS, a popular evaluation tool, splits an answer into statements and checks each one against all the retrieved text, pooled together. It gives one score per answer. But it can't say which citation is wrong, or whether a page is about the wrong subject.",
+      "estimated_duration_s": 19.6,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Every page collapses into one pooled pile feeding a single dial.",
+        "show": [
+          {
+            "at": 0.3,
+            "event": "pages collapse into the pooled pile"
+          },
+          {
+            "at": 0.55,
+            "event": "one dial reads a single score"
+          },
+          {
+            "at": 0.78,
+            "event": "a question mark: which citation?"
+          }
+        ],
+        "manim": {
+          "class": "B06_Ragas"
+        },
+        "motion_claim": "Every page collapses into one pooled pile feeding a single dial."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 15.27,
+      "audio_file": "mp3/beat-B06.mp3",
+      "render_duration_s": 15.291666666666666,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B06.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B07",
+      "act": "2 what others have done",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "ALCE, a benchmark from Princeton, measured citation quality and found that, on one dataset, even the best models lacked full citation support about half the time. But it's built to compare models on fixed datasets, not to check your own app.",
+      "estimated_duration_s": 16.4,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A sealed block labelled 'fixed dataset' with a half-filled gauge beside it.",
+        "show": [
+          {
+            "at": 0.15,
+            "event": "the sealed fixed-dataset block lands"
+          },
+          {
+            "at": 0.4,
+            "event": "the gauge fills to about half"
+          },
+          {
+            "at": 0.78,
+            "event": "a seal band closes the block"
+          }
+        ],
+        "manim": {
+          "class": "B07_Alce"
+        },
+        "motion_claim": "A sealed block labelled 'fixed dataset' with a half-filled gauge beside it."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 13.85,
+      "audio_file": "mp3/beat-B07.mp3",
+      "render_duration_s": 13.875,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B07.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B08",
+      "act": "2 what others have done",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "The closest work is RAGChecker, from Amazon. It checks answers claim by claim, and it can tell retriever errors from generator errors. But it needs a correct reference answer written for every question, and it doesn't check each citation or the subject.",
+      "estimated_duration_s": 16.8,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A claim slip next to a 'reference answer' card that must be written first; the card's outline is drawn in by hand, slowly.",
+        "show": [
+          {
+            "at": 0.15,
+            "event": "the claim slip is on stage"
+          },
+          {
+            "at": 0.55,
+            "event": "the reference-answer card's outline draws in, slowly"
+          },
+          {
+            "at": 0.85,
+            "event": "the quill finishes the card"
+          }
+        ],
+        "manim": {
+          "class": "B08_RagChecker"
+        },
+        "motion_claim": "A claim slip next to a 'reference answer' card that must be written first; the card's outline is drawn in by hand, slowly."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 14.17,
+      "audio_file": "mp3/beat-B08.mp3",
+      "render_duration_s": 14.208333333333334,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B08.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B09",
+      "act": "2 what others have done",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "Veracite needs no reference answer. It checks each citation on its own, and it checks the subject, which car, using metadata the app already has.",
+      "estimated_duration_s": 10.0,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Each claim slip gets its own arrow to its own exact page, drawn dotted; a small car tag lights on each page.",
+        "show": [
+          {
+            "at": 0.2,
+            "event": "three slips and three pages"
+          },
+          {
+            "at": 0.45,
+            "event": "dotted arrows, one per slip"
+          },
+          {
+            "at": 0.75,
+            "event": "a car tag lights on each page"
+          }
+        ],
+        "manim": {
+          "class": "B09_PerCitation"
+        },
+        "motion_claim": "Each claim slip gets its own arrow to its own exact page, drawn dotted; a small car tag lights on each page."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 8.75,
+      "audio_file": "mp3/beat-B09.mp3",
+      "render_duration_s": 8.75,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B09.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B10",
+      "act": "3 methods",
+      "lane": "bookend",
+      "proof_gate": "CARD",
+      "narration_text": "Four terms before the plan. RAG: an app that answers from retrieved documents. Citation: the passage an answer points to. Claim: one fact inside an answer. LLM judge: a model that grades another model's output.",
+      "estimated_duration_s": 14.0,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "REMOTION",
+        "source": "own",
+        "show": [
+          {
+            "at": 0.1,
+            "event": "'RAG' lands"
+          },
+          {
+            "at": 0.36,
+            "event": "'citation' lands"
+          },
+          {
+            "at": 0.58,
+            "event": "'claim' lands"
+          },
+          {
+            "at": 0.76,
+            "event": "'LLM judge' lands"
+          }
+        ],
+        "remotion": {
+          "pattern": "ClaudeDefinitions",
+          "props": {
+            "title": "Terms In This Film",
+            "terms": [
+              {
+                "term": "RAG",
+                "meaning": "an app that answers from retrieved documents"
+              },
+              {
+                "term": "citation",
+                "meaning": "the passage an answer points to"
+              },
+              {
+                "term": "claim",
+                "meaning": "one fact inside an answer"
+              },
+              {
+                "term": "LLM judge",
+                "meaning": "a model that grades another model's output"
+              }
+            ],
+            "folderLabel": "",
+            "durationSeconds": 12.84
+          }
+        }
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "TERMS card: four prerequisites, one line each."
+      },
+      "actual_duration_s": 12.84,
+      "audio_file": "mp3/beat-B10.mp3",
+      "render_duration_s": 12.875,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/B10.mp4",
+        "filled_by": "media",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B11",
+      "act": "3 methods",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "The first version of Veracite will run on my laptop, checking answers RideReady has already saved. A cloud version that checks a live app is already designed, and comes after.",
+      "estimated_duration_s": 12.0,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A solid box marked 'local' holds the traces; a cloud beside it is drawn dotted and labelled 'next' (not crossed out).",
+        "show": [
+          {
+            "at": 0.15,
+            "event": "the local box with its traces"
+          },
+          {
+            "at": 0.62,
+            "event": "the dotted cloud draws in"
+          },
+          {
+            "at": 0.82,
+            "event": "'next' lands under it"
+          }
+        ],
+        "manim": {
+          "class": "B11_Scope"
+        },
+        "motion_claim": "A solid box marked 'local' holds the traces; a cloud beside it is drawn dotted and labelled 'next' (not crossed out)."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 10.39,
+      "audio_file": "mp3/beat-B11.mp3",
+      "render_duration_s": 10.416666666666666,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B11.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B12",
+      "act": "3 methods",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "My data comes from RideReady: real owner's manuals from five vehicles, about seventy-five hundred chunks. First, I'll add logging that records each question, the pages it retrieved, and the answer, without changing how RideReady behaves.",
+      "estimated_duration_s": 14.0,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Five manual stacks feed into a small recorder; trace cards come out the other side.",
+        "show": [
+          {
+            "at": 0.12,
+            "event": "five manual stacks stand"
+          },
+          {
+            "at": 0.5,
+            "event": "the recorder lands, its light on"
+          },
+          {
+            "at": 0.75,
+            "event": "trace cards come out the other side"
+          }
+        ],
+        "manim": {
+          "class": "B12_Data"
+        },
+        "motion_claim": "Five manual stacks feed into a small recorder; trace cards come out the other side."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 14.1,
+      "audio_file": "mp3/beat-B12.mp3",
+      "render_duration_s": 14.125,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B12.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B13",
+      "act": "3 methods",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "I'll ask normal questions, and cross-vehicle ones, like an F-150 question while the Ford Explorer manual is selected. I'll also re-run the original Ford question on the old version of RideReady, to reproduce the failure.",
+      "estimated_duration_s": 14.0,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "An 'F-150' slip drops onto an 'Explorer' stack; a dotted outline marks it 'to test'. Then a rewind arrow, and the old Camry page reappears.",
+        "show": [
+          {
+            "at": 0.25,
+            "event": "the F-150 slip drops onto the Explorer stack"
+          },
+          {
+            "at": 0.45,
+            "event": "a dotted outline: 'to test'"
+          },
+          {
+            "at": 0.75,
+            "event": "a rewind arrow; the old Camry page reappears"
+          }
+        ],
+        "manim": {
+          "class": "B13_CrossVehicle"
+        },
+        "motion_claim": "An 'F-150' slip drops onto an 'Explorer' stack; a dotted outline marks it 'to test'. Then a rewind arrow, and the old Camry page reappears."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 13.61,
+      "audio_file": "mp3/beat-B13.mp3",
+      "render_duration_s": 13.625,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B13.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B14",
+      "act": "3 methods",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "I'll also build a few failures on purpose: a citation to a page that isn't there, and a claim cited to the wrong page. These are only for tuning, and are labeled as constructed.",
+      "estimated_duration_s": 13.6,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Two slips with a 'constructed' label: one arrow points to an empty spot, the other points to the wrong page.",
+        "show": [
+          {
+            "at": 0.3,
+            "event": "slip one's arrow points at an empty spot"
+          },
+          {
+            "at": 0.55,
+            "event": "slip two's arrow points at the wrong page"
+          },
+          {
+            "at": 0.85,
+            "event": "'constructed' tags both"
+          }
+        ],
+        "manim": {
+          "class": "B14_Constructed"
+        },
+        "motion_claim": "Two slips with a 'constructed' label: one arrow points to an empty spot, the other points to the wrong page."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 10.3,
+      "audio_file": "mp3/beat-B14.mp3",
+      "render_duration_s": 10.333333333333334,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B14.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B15",
+      "act": "3 methods",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "Then I'll build it piece by piece, each with tests: a citation resolver, verdict rules, a judge adapter, a claim splitter, an evidence checker, a local database, and one command, veracite show.",
+      "estimated_duration_s": 12.8,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Dotted blocks line up left to right, each with a small test light (unlit, because not built yet).",
+        "show": [
+          {
+            "at": 0.2,
+            "event": "the first dotted block"
+          },
+          {
+            "at": 0.5,
+            "event": "blocks keep lining up"
+          },
+          {
+            "at": 0.85,
+            "event": "the seventh block: veracite show"
+          }
+        ],
+        "manim": {
+          "class": "B15_BuildOrder"
+        },
+        "motion_claim": "Dotted blocks line up left to right, each with a small test light (unlit, because not built yet)."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 10.92,
+      "audio_file": "mp3/beat-B15.mp3",
+      "render_duration_s": 10.958333333333334,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B15.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B16",
+      "act": "3 methods",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "One rule holds throughout. Veracite will never pass a claim by default. Missing vehicle metadata becomes \"unknown\". A judge timeout becomes \"unverified\". Never \"supported\".",
+      "estimated_duration_s": 9.6,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A slip with a missing tag reaches the dotted gate; a stamp lands reading 'unknown', not a check mark.",
+        "show": [
+          {
+            "at": 0.3,
+            "event": "the slip with the missing tag reaches the gate"
+          },
+          {
+            "at": 0.55,
+            "event": "the stamp lands 'unknown'"
+          },
+          {
+            "at": 0.75,
+            "event": "a second stamp: 'unverified'"
+          }
+        ],
+        "manim": {
+          "class": "B16_NeverPass"
+        },
+        "motion_claim": "A slip with a missing tag reaches the dotted gate; a stamp lands reading 'unknown', not a check mark."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 10.56,
+      "audio_file": "mp3/beat-B16.mp3",
+      "render_duration_s": 10.583333333333334,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B16.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B17",
+      "act": "3 methods",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "Do I have what I need? OpenAI API credits for the judge, with a spend cap so the budget can't run out silently. A free local model for development. My laptop, the RideReady data, and GitHub. What I already know: RAG pipelines in Python. What I'll learn: claim splitting, LLM judges, and measuring a checker's own error.",
+      "estimated_duration_s": 22.8,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A short checklist ticks in; then the 'have' stack stands solid and the 'new' stack is an outline that fills with one layer.",
+        "show": [
+          {
+            "at": 0.1,
+            "event": "the checklist ticks in, item by item"
+          },
+          {
+            "at": 0.62,
+            "event": "the solid 'have' block"
+          },
+          {
+            "at": 0.8,
+            "event": "the dotted 'new' column fills"
+          }
+        ],
+        "manim": {
+          "class": "B17_HaveNew"
+        },
+        "motion_claim": "A short checklist ticks in; then the 'have' stack stands solid and the 'new' stack is an outline that fills with one layer."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 18.45,
+      "audio_file": "mp3/beat-B17.mp3",
+      "render_duration_s": 18.458333333333332,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B17.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B18",
+      "act": "4 evaluation",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "How will I know it worked? First, five tests anyone can rerun. The Camry case must return \"subject mismatch\", and without vehicle metadata, \"unknown\", never \"match\". An F-150 question in an Explorer session must return \"mismatch\". A fake citation must return \"invalid\". A wrong-page citation must name the right page. And a judge timeout must return \"unverified\".",
+      "estimated_duration_s": 22.8,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Five test lights in a row, drawn dotted, labelled T1 to T5.",
+        "show": [
+          {
+            "at": 0.15,
+            "event": "five dotted test lights, T1 to T5"
+          },
+          {
+            "at": 0.35,
+            "event": "a marker steps along the row as each test is named"
+          },
+          {
+            "at": 0.9,
+            "event": "the marker reaches T5"
+          }
+        ],
+        "manim": {
+          "class": "B18_FiveTests"
+        },
+        "motion_claim": "Five test lights in a row, drawn dotted, labelled T1 to T5."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 20.33,
+      "audio_file": "mp3/beat-B18.mp3",
+      "render_duration_s": 20.333333333333332,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B18.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B19",
+      "act": "4 evaluation",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "Then accuracy. I'll hand-label forty real claims that never touch tuning. Veracite passes if it never says \"supported\" on a wrong-subject claim, and gives at most two false \"mismatch\" alarms. Every error is reported as a count, with the sample size.",
+      "estimated_duration_s": 16.4,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A smaller gate turns to inspect the first gate; a tally board shows '40 claims', 'false supported: must be 0', 'false mismatch: at most 2'.",
+        "show": [
+          {
+            "at": 0.2,
+            "event": "the scan line sweeps the first gate"
+          },
+          {
+            "at": 0.4,
+            "event": "'40 claims'"
+          },
+          {
+            "at": 0.6,
+            "event": "'false supported 0'"
+          },
+          {
+            "at": 0.75,
+            "event": "'false mismatch ≤2'"
+          }
+        ],
+        "manim": {
+          "class": "B19_CheckChecker"
+        },
+        "motion_claim": "A smaller gate turns to inspect the first gate; a tally board shows '40 claims', 'false supported: must be 0', 'false mismatch: at most 2'."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 14.38,
+      "audio_file": "mp3/beat-B19.mp3",
+      "render_duration_s": 14.416666666666666,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B19.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B20",
+      "act": "4 evaluation",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "I'll also run RAGAS on the same traces. If RAGAS catches everything Veracite catches, Veracite adds nothing, and I'll say so. Any false \"supported\" on a wrong car, or more than two false alarms, also means it failed.",
+      "estimated_duration_s": 15.2,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Two dials side by side, 'RAGAS' and 'Veracite', drawn dotted, with a balance scale between them.",
+        "show": [
+          {
+            "at": 0.15,
+            "event": "two dials and the balance"
+          },
+          {
+            "at": 0.4,
+            "event": "the balance levels: same catches"
+          },
+          {
+            "at": 0.8,
+            "event": "a fail flag rises"
+          }
+        ],
+        "manim": {
+          "class": "B20_Baseline"
+        },
+        "motion_claim": "Two dials side by side, 'RAGAS' and 'Veracite', drawn dotted, with a balance scale between them."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 13.33,
+      "audio_file": "mp3/beat-B20.mp3",
+      "render_duration_s": 13.333333333333334,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B20.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B21",
+      "act": "4 evaluation",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "Known limits. Forty claims is a small set, and I'm the only labeler. It's one domain, car manuals. RideReady and the judge both use OpenAI models, so they could share the same blind spot. And the subject check only works when pages carry vehicle metadata.",
+      "estimated_duration_s": 18.0,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "A judge stamp lands 'supported' on a slip whose own mark shows it is wrong; a warning flag rises.",
+        "show": [
+          {
+            "at": 0.2,
+            "event": "small set: a short tally"
+          },
+          {
+            "at": 0.5,
+            "event": "the stamp lands 'supported' on the wrong slip"
+          },
+          {
+            "at": 0.8,
+            "event": "a warning flag rises"
+          }
+        ],
+        "manim": {
+          "class": "B21_Limits"
+        },
+        "motion_claim": "A judge stamp lands 'supported' on a slip whose own mark shows it is wrong; a warning flag rises."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 15.23,
+      "audio_file": "mp3/beat-B21.mp3",
+      "render_duration_s": 15.25,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B21.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "B22",
+      "act": "4 evaluation",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "To sum up. Veracite will check whether each citation is real, on the right subject, and backs up its claim. Others score whole answers or need reference answers. I'll build it locally on real RideReady data, and it passes only if it never calls a wrong car \"supported\". Today, the design exists. The code, the labeled set, and the results come next.",
+      "estimated_duration_s": 24.8,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Left, solid: design document, RideReady app, the recorded failure. Right, dotted outlines drawing in: code, labeled set, results.",
+        "show": [
+          {
+            "at": 0.15,
+            "event": "three checks on the claim"
+          },
+          {
+            "at": 0.75,
+            "event": "left: the solid objects that exist"
+          },
+          {
+            "at": 0.88,
+            "event": "right: dotted outlines draw in"
+          }
+        ],
+        "manim": {
+          "class": "B22_Summary"
+        },
+        "motion_claim": "Left, solid: design document, RideReady app, the recorded failure. Right, dotted outlines drawing in: code, labeled set, results."
+      },
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "show-tell style: one drawn object or scene on a cream stage per beat, minimal labels, with the voice carrying the explanation. The negative space is the style, so only underfill and clustered are waived; edge-bleed, empty-frame and contrast still apply."
+      },
+      "actual_duration_s": 18.58,
+      "audio_file": "mp3/beat-B22.mp3",
+      "render_duration_s": 18.583333333333332,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/B22.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "BHTF",
+      "act": "your turn",
+      "lane": "bookend",
+      "proof_gate": "SHOW",
+      "narration_text": "Your turn. Take one answer from any AI app that cites sources. For each fact in it, open the cited passage and check two things: does it say this, and is it about the same thing you asked?",
+      "estimated_duration_s": 15.2,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "REMOTION",
+        "source": "own",
+        "show": [
+          {
+            "at": 0.0,
+            "event": "composer opens — 'Your turn.'"
+          },
+          {
+            "at": 0.12,
+            "event": "the prompt types in full"
+          },
+          {
+            "at": 0.84,
+            "event": "the two check lines land"
+          }
+        ],
+        "remotion": {
+          "pattern": "ClaudeComposerAsk",
+          "props": {
+            "greeting": "Your turn.",
+            "topic": "VERACITE · YOUR TURN",
+            "segment": "Check One Citation Yourself",
+            "command": "Take one answer from any AI app that cites sources. For each fact in it, open the cited passage and check two things: does it say this, and is it about the same thing you asked?",
+            "runningText": "paste this into Claude…",
+            "output": [
+              "Does the cited passage actually say this?",
+              "Is it about the same thing you asked?"
+            ],
+            "folderLabel": "Veracite",
+            "modelLabel": "Opus 5",
+            "effortLabel": "High"
+          }
+        }
+      },
+      "actual_duration_s": 10.33,
+      "audio_file": "mp3/beat-BHTF.mp3",
+      "render_duration_s": 10.333333333333334,
+      "build": {
+        "status": "VIDEO",
+        "src": "media/BHTF.mp4",
+        "filled_by": "media",
+        "at": "2026-11-24T21:25:59"
+      }
+    },
+    {
+      "beat_id": "BOUT",
+      "act": "outro",
+      "lane": "manim",
+      "proof_gate": "SHOW",
+      "narration_text": "Veracite, by Tanmay.",
+      "display_text": "Veracite. Tanmay Chandan.",
+      "estimated_duration_s": 4.0,
+      "voice": "am_onyx",
+      "engine": "kokoro",
+      "shot": {
+        "type": "GRAPHIC",
+        "source": "own",
+        "visual_intent": "Title card: 'Veracite' large in ink, a rule drawing under it, then 'Tanmay Chandan'. No channel handle, no mascot.",
+        "show": [
+          {
+            "at": 0.05,
+            "event": "the title lands"
+          },
+          {
+            "at": 0.2,
+            "event": "a rule draws under it"
+          },
+          {
+            "at": 0.35,
+            "event": "the author name lands"
+          }
+        ],
+        "manim": {
+          "class": "BOUT_Title"
+        },
+        "motion_claim": "The rule draws under the title and the author name lands."
+      },
+      "kind": "outro_voice",
+      "tail_silence_s": 1.0,
+      "qc": {
+        "sparse_by_design": true,
+        "sparse_reason": "Title outro: two lines of type and one rule on the cream stage."
+      },
+      "actual_duration_s": 3.15,
+      "audio_file": "mp3/beat-BOUT.mp3",
+      "render_duration_s": 3.1666666666666665,
+      "build": {
+        "status": "MANIM",
+        "src": "manim/BOUT.mp4",
+        "filled_by": "manim",
+        "at": "2026-11-24T21:25:59"
+      }
+    }
+  ]
+}

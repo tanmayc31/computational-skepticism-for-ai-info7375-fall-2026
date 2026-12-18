@@ -1,0 +1,44 @@
+[run] skip B02_ClaimSlips — B02 already filled
+[run] skip B03_TowCenter — B03 already filled
+[run] skip B04_WrongPage — B04 already filled
+[run] skip B05_Survey — B05 already filled
+[run] skip B06_Ragas — B06 already filled
+[run] skip B07_Alce — B07 already filled
+[run] skip B08_RagChecker — B08 already filled
+[run] skip B09_PerCitation — B09 already filled
+[run] skip B11_Scope — B11 already filled
+[run] skip B12_Data — B12 already filled
+[run] skip B13_CrossVehicle — B13 already filled
+[run] skip B14_Constructed — B14 already filled
+[run] skip B15_BuildOrder — B15 already filled
+[run] skip B16_NeverPass — B16 already filled
+[run] skip B17_HaveNew — B17 already filled
+[run] skip B18_FiveTests — B18 already filled
+[run] skip B19_CheckChecker — B19 already filled
+[run] skip B20_Baseline — B20 already filled
+[run] skip B21_Limits — B21 already filled
+[run] skip B22_Summary — B22 already filled
+[run] skip BOUT_Title — BOUT already filled
+[run] nothing to render — recompiling only
+[run] GATE L — beat-mix lint
+[beat-lint] clean — beat mix OK (beat_sheet.json)
+[run] GATE SHAPE — finance chart-shape enforcement
+[gate-shape] skip — not a finance reel (beat_sheet.json)
+[remotion] BEHIND: 4.0.535 installed, 4.0.547 is latest. Bear's rule: use the latest Remotion. Run `./art remotion-upgrade`, then re-render and re-gate.
+[remotion] BIDEA: filled already (skip)
+[remotion] B10: filled already (skip)
+[remotion] BHTF: filled already (skip)
+[remotion] done — run `bash scripts/run.sh <REEL>` to compile the cut
+[art] compiled BOUT  MANIM     3.2s  ← BOUT.mp4
+[art] motion histogram: graphic:21  remotion:3
+[art] SKIN LINT: BIDEA: palette=claude but the cold open is 'BrutalistHesitantWriter' — COLD OPEN LAW wants ClaudeComposerAsk
+[art] SKIN LINT: BOUT: palette=claude but the outro is 'un-annotated' — OUTRO LAW wants ClaudeTitleOutro
+[art] build stamp → beat_sheet.json (24/24 filled)
+[art] QC contact sheet → /Users/tanmaychandan/Desktop/ST-Computational-Skepticism/Final Project Film/youtube/show-tell-veracite-plan/qc-sheet.png
+[art] wrote /Users/tanmaychandan/Desktop/ST-Computational-Skepticism/Final Project Film/youtube/show-tell-veracite-plan/show-tell-veracite-plan-slate.mp4  (311.5s, audio: per-beat timeline (source audio preserved), drawtext: no — PIL overlays)
+[art] slots: 24/24 filled — BIDEA:VIDEO B02:MANIM B03:MANIM B04:MANIM B05:MANIM B06:MANIM B07:MANIM B08:MANIM B09:MANIM B10:VIDEO B11:MANIM B12:MANIM B13:MANIM B14:MANIM B15:MANIM B16:MANIM B17:MANIM B18:MANIM B19:MANIM B20:MANIM B21:MANIM B22:MANIM BHTF:VIDEO BOUT:MANIM
+[run] GATE V — frame-level visual QC on the compiled reel
+[gate-v] frames=48 BLOCKER=0 MAJOR=0 → /Users/tanmaychandan/Desktop/ST-Computational-Skepticism/Final Project Film/youtube/show-tell-veracite-plan/_qc/REPORT.md
+[run] done → /Users/tanmaychandan/Desktop/ST-Computational-Skepticism/Final Project Film/youtube/show-tell-veracite-plan  (QC gates: on)
+[run] REVIEW built; no final exported. Use ./art final <reel> for a verified master.
+[run] any remaining slates are YOUR slots — see /Users/tanmaychandan/Desktop/ST-Computational-Skepticism/Final Project Film/youtube/show-tell-veracite-plan/SHOTLIST.md

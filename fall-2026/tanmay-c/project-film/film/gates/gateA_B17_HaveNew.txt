@@ -1,0 +1,5 @@
+# Gate A rerun — 2026-11-24 22:13:42 EST — scenes.py sha256 1046a819a589e930… (final, as rendered in the 4K master)
+[OK   ]   [12 distinct / None beats]
+
+[static-check] 1 scene(s): 1 clean · 0 warn · 0 error
+exit=0

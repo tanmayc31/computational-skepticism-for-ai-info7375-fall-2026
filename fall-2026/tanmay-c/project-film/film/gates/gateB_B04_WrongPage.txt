@@ -1,0 +1,14 @@
+# Gate B rerun — 2026-11-24 22:14:03 EST — scenes.py sha256 1046a819a589e930… (final, as rendered in the 4K master)
+# command: manim_layout_audit.py scenes.py --class B04_WrongPage --curve-strict
+[audit] scenes: 17 snapshots → CLEAN
+[audit] report: /Users/tanmaychandan/Desktop/ST-Computational-Skepticism/Final Project Film/youtube/show-tell-veracite-plan/layout_audit.md
+exit=0
+
+## layout_audit.md
+# Layout audit — scenes
+
+- snapshots inspected: **17**
+- errors: **0**  ·  warnings: **0**
+- safe area (half-extents): ±6.3 x / ±3.4 y
+
+✅ No text overlaps or out-of-frame text detected.
